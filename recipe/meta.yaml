@@ -1,5 +1,5 @@
 {% set name = "gdown" %}
-{% set version = "6.5.2" %}
+{% set version = "7.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d372ee7e19fb521eccdc3fa9c77b38ce0591d86b83edb7b151835417afeb162f
+  sha256: 6e6d45ae0258049735a3d18c25cb1de4add9bf672e0c4bb11c53cd0cc9a270c4
 
 build:
   noarch: python
